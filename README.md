@@ -2,6 +2,9 @@
 
 **Binance Macro Confluence Structure Engine**: a TradingView indicator (Pine Script v6) that draws support and resistance only where several independent sources agree on a price.
 
+![Confluence S&R v2 on INJ/USDT daily](screenshot.png)
+*INJ/USDT, 1D on Binance. The thick red level just above price is a weekly-close confluence (`Count: 3 (1D, 1W, 14W)`); price is testing it from below.*
+
 Most S&R tools draw a line at every swing high and low, which clutters the chart. This one waits for confluence: a level shows up only when swing pivots and higher-timeframe closes cluster at the same price.
 
 ## How it works
@@ -29,6 +32,8 @@ Most S&R tools draw a line at every swing high and low, which clutters the chart
 4. For alerts: **Create alert** → condition **Any alert() function call**
 
 ## Key settings
+
+![Indicator settings panel](settings.png)
 
 | Setting | Default | What it does |
 |---|---|---|
